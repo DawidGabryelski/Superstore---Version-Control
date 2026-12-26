@@ -206,7 +206,6 @@ Osobna gałąź utworzona z ukończonej wersji. Pokazuje budowę nowej wersji na
 |---|---|---|---|
 | Obliczenia wizualne | Klienci | szybka analiza ad hoc, brak zmian w modelu, brak konfliktów w TMDL | logika jest związana z jedną wizualizacją i nie da się jej użyć ponownie |
 | Grupa obliczeń | Produkty | jedna definicja obsługuje wiele miar, brak mnożenia miar czasowych | wymaga jawnych miar, wybranego roku i uwagi przy miarach procentowych |
-| Funkcje DAX / klasyczne miary | **[UZUPEŁNIJ]** | czytelny kod, możliwość ponownego użycia | więcej obiektów w modelu, ryzyko konfliktów w plikach TMDL |
 
 ### 5.2 Wnioski z pracy w zespole
 
