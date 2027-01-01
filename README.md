@@ -20,7 +20,7 @@ To show that I understand what project work on a Power BI report looks like: the
 ### 1.3 Specific goals
 
 1. **Working with Git and PBIP.** Recreate the cycle of branch divergence, merging via pull request, conflict resolution and version tagging.
-2. **Three approaches to analysis.** Apply visual calculations, calculation groups and DAX functions where each of them makes sense, and describe the differences.
+2. **Two approaches to analysis.** Apply  calculation groups and DAX functions where each of them makes sense, and describe the differences.
 3. **Multiple versions of one report.** Prepare a desktop version and a version for the mobile view in separate branches.
 4. **Documentation of decisions.** Describe the problems encountered along the way and how they were solved.
 
@@ -38,7 +38,7 @@ To show that I understand what project work on a Power BI report looks like: the
 | Branch | "Person" | Page | Approach |
 |---|---|---|---|
 | `Customer-Page` | Customer analyst | Customers | visual calculations |
-| `Product-Page` | Product analyst | Products | calculation group (`Time Calc`) |
+| `Product-Page` | Product analyst | Products | calculation group |
 | `main` | merge | all pages | finished version, tag `v1.0-final` |
 | `Mobile-View` | mobile view | version for phone or tablet | tag `v1.0-mobile` |
 
@@ -110,6 +110,8 @@ flowchart LR
     DimProduct --> FactSales
     DimLocation --> FactSales
     DimShipMode --> FactSales
+    DimSegment --> FactSales
+    DimRegion --> FactSales
     Date --> FactSales
 ```
 
@@ -184,7 +186,7 @@ The product analyst's page, built in the `Product-Page` branch.
 
 
 
-### 4.4 Mobile version 
+### 4.3 Mobile version 
 
 A separate branch created from the finished version. It shows how a new version is built on existing resources. The visual design was changed while keeping the original palette. The page is a customer search tool intended to support sales staff in conversations with specific customers. The 1600:1000 dimensions serve to keep the existing elements and adapt them to tablet-type devices. 
 
